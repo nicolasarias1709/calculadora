@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div>
+    <h1>HTML, CSS Y Javascript</h1>
+   </div> 
+   <div>
+    <h1></h1>
+    <h2 id="subt"></h2>
+    <h2 class="msj"></h2>
+   </div>
+   <div>
+    <p id="parr"></p>
+    <h3 id="n1">45</h3>
+    <h4 id="n2">23</h4>
+    <span id="r"></span>
+   </div>
+
+   <!-- 🚀 Ejemplos de formulario -->
+   <div>
+      <h2>Formulario de ejemplo</h2>
+      
+      <!-- Radio buttons -->
+      <p>Elige tu color favorito:</p>
+      <input type="radio" name="color" value="rojo"> Rojo <br>
+      <input type="radio" name="color" value="azul"> Azul <br>
+      <input type="radio" name="color" value="verde"> Verde <br><br>
+
+      <!-- Checkboxes -->
+      <p>Selecciona tus hobbies:</p>
+      <input type="checkbox" name="hobby" value="leer"> Leer <br>
+      <input type="checkbox" name="hobby" value="deporte"> Hacer deporte <br>
+      <input type="checkbox" name="hobby" value="musica"> Escuchar música <br><br>
+
+      <!-- Select -->
+      <p>Selecciona tu país:</p>
+      <select name="pais" id="pais">
+        <option value="colombia">Colombia</option>
+        <option value="mexico">México</option>
+        <option value="españa">España</option>
+        <option value="argentina">Argentina</option>
+      </select>
+   </div>
+
+   <script>
+    //querySelector
+    console.log(document);
+    document.querySelector("h2").textContent = "hola ADSO 3139319";
+    document.querySelector("#subt").textContent = "hola a todos";
+    document.querySelector(".msj").textContent = "3139319";
+
+    //getElementById
+    document.getElementById("parr").textContent = "buenas noches";
+    let num1 = document.getElementById("n1");
+    let num2 = document.getElementById("n2");
+    let r = document.getElementById("r");
+
+    r.textContent = (num1.textContent / num2.textContent).toFixed(2);
+   </script>
+</body>
+</html>
